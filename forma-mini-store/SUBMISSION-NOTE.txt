@@ -1,0 +1,32 @@
+SUBMISSION NOTE
+
+Project: Interactive Quiz / Mini E-Commerce App
+Submission: Mini E-Commerce App — Forma
+
+Dear Mentor,
+
+I am submitting my Mini E-Commerce App project for review.
+
+The project is developed using HTML, CSS, and vanilla JavaScript. It is a responsive product catalog where products are stored as JavaScript objects and rendered dynamically on the page.
+
+Implemented requirements:
+- Dynamic product cards rendered from JavaScript object data.
+- Product search and category filtering.
+- Add-to-cart functionality.
+- Increase/decrease item quantities and remove products.
+- Live cart item count.
+- Automatic subtotal and line-total price calculations.
+- Slide-out shopping cart.
+- Checkout preview modal displaying selected products and estimated total.
+- Responsive layout and empty-state handling.
+
+The checkout is a frontend preview only; it does not process real payments or orders.
+
+To run the project, extract the ZIP file and open `index.html` in a modern web browser.
+
+Kindly review my project and approve my submission.
+
+Thank you.
+
+Regards,
+[Your Name]

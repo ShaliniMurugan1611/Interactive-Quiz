@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive mini shop with an interactive cart and checkout preview.">
+  <title>Forma — Everyday Objects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="Forma home"><span class="logo-mark">f.</span> forma</a>
+    <nav aria-label="Main navigation"><a href="#shop">Shop</a><a href="#about">Our approach</a></nav>
+    <button class="cart-pill" id="open-cart" type="button" aria-label="Open shopping cart">
+      <span>Bag</span><span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THOUGHTFUL THINGS, EVERY DAY</p>
+        <h1>Good design.<br><em>Better living.</em></h1>
+        <p class="hero-text">A considered collection of useful objects for work, rest, and everything in between.</p>
+        <a class="hero-link" href="#shop">Explore the collection <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="Decorative product arrangement">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div><div class="art-vase"></div><div class="art-book book-one"></div><div class="art-book book-two"></div>
+        <span class="art-note">OBJECTS<br>WITH INTENTION</span>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE EDIT</p><h2>Everyday essentials</h2></div>
+        <p class="section-note">Small details. Big difference.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search the collection…" aria-label="Search products"></label>
+        <label class="filter-wrap"><span class="sr-only">Filter products by category</span>
+          <select id="category-filter"><option value="all">All objects</option><option value="Desk">Desk</option><option value="Home">Home</option><option value="Accessories">Accessories</option></select>
+        </label>
+      </div>
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">LESS, BUT BETTER</p>
+      <h2>Made to be used.<br><em>Made to be kept.</em></h2>
+      <p>Forma is a fictional concept store built around practical design, honest materials, and the joy of everyday rituals.</p>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#"><span class="logo-mark">f.</span> forma</a><span>Thoughtful things for everyday life.</span><span>© 2026 Forma Studio</span></footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button class="icon-button" id="close-cart" aria-label="Close cart">×</button></div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-bottom">
+      <div class="subtotal"><span>Subtotal</span><strong id="cart-total">₹0</strong></div>
+      <p class="shipping-note">Shipping and taxes calculated at checkout.</p>
+      <button class="checkout-button" id="checkout-button" type="button">Preview checkout <span>→</span></button>
+      <button class="continue-button" id="continue-shopping" type="button">Continue shopping</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkout-backdrop"></div>
+  <section class="checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" aria-hidden="true">
+    <button class="icon-button modal-close" id="close-checkout" aria-label="Close checkout preview">×</button>
+    <p class="eyebrow">ORDER SUMMARY</p>
+    <h2 id="checkout-title">Checkout preview</h2>
+    <p class="modal-intro">This is a demo checkout. No payment will be collected.</p>
+    <div id="checkout-lines" class="checkout-lines"></div>
+    <div class="checkout-total"><span>Estimated total</span><strong id="checkout-total">₹0</strong></div>
+    <div class="demo-notice"><span>✦</span><p><strong>You're all set.</strong><br>This portfolio demo does not process real orders or payments.</p></div>
+    <button class="checkout-button" id="finish-checkout" type="button">Done</button>
+  </section>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
